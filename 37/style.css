@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fcf8f5;
+    padding: 40px;
+}
+.mtavari {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.pasaxismgebeli-nawili {
+    flex: 3;
+}
+
+.mtavari-satauri {
+    color: #260f08;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.produqtebis-bade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.kartochka {
+    display: flex;
+    flex-direction: column;
+}
+
+.suratis-bloki {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.surati {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.yidvis-knopka {
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    color: #260f08;
+    border: 1px solid #ad8980;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.kategoria {
+    color: #87635a;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+.saxელი {
+    color: #260f08;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+.fasi {
+    color: #c73b0f;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.kalata {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.kalatis-satauri {
+    color: #c73b0f;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.carieli-kalata {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.carieli-surati {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.carieli-teqsti {
+    color: #87635a;
+    font-size: 13px;
+    font-weight: bold;
+}
